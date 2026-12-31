@@ -1,0 +1,193 @@
+
+<!DOCTYPE html>
+<html lang="or">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ଶୁଭ ନବବର୍ଷ ୨୦୨୭ | ଜୟ ଜଗନ୍ନାଥ</title>
+
+    <!-- Odia and English fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Noto+Serif+Oriya:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Background Scene -->
+    <div class="scene">
+        <img
+            id="temple"
+            src="assets/textures/temple-night.jpg"
+            alt="ଶ୍ରୀମନ୍ଦିର"
+        >
+
+        <div class="vignette"></div>
+        <div class="light-rays"></div>
+        <div class="horizon-glow"></div>
+    </div>
+
+    <!-- Particle Animation -->
+    <canvas id="particles"></canvas>
+
+    <!-- Opening Screen -->
+    <section id="opening" class="screen active">
+
+        <div class="opening-content">
+
+            <p class="opening-odia">॥ ଜୟ ଜଗନ୍ନାଥ ॥</p>
+
+            <h1>THE DIVINE BEGINNING</h1>
+
+            <p class="opening-subtitle">
+                A New Year Blessing From The Sacred Land Of Puri
+            </p>
+
+            <button id="enterBtn" class="gold-button">
+                BEGIN THE EXPERIENCE
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- Cinematic Film Section -->
+    <main id="film" class="screen">
+
+        <div id="bellIndicator" class="bell-indicator">
+            ॥ ଜୟ ଜଗନ୍ନାଥ ॥
+        </div>
+
+        <!-- Temple Introduction -->
+        <div id="introCopy" class="intro-copy">
+
+            <p>THE SACRED LAND OF PURI</p>
+
+            <h2>ମହାପ୍ରଭୁ ଶ୍ରୀଜଗନ୍ନାଥ</h2>
+
+            <span>ଅନନ୍ତ କୃପା · ଅସୀମ ଆଶୀର୍ବାଦ</span>
+
+        </div>
+
+        <!-- Grand Year Reveal -->
+        <div id="yearReveal" class="year-reveal">
+
+            <p>WELCOME TO THE NEW BEGINNING</p>
+
+            <h1>2027</h1>
+
+            <span>॥ ଜୟ ଜଗନ୍ନାଥ ॥</span>
+
+        </div>
+
+        <!-- Final Wish -->
+        <div id="finalWish" class="final-wish">
+
+            <p>A BLESSING FOR YOUR NEW BEGINNING</p>
+
+            <h1>MAY LORD JAGANNATH BLESS YOU</h1>
+
+            <p class="final-odia">
+                ମହାପ୍ରଭୁଙ୍କ କୃପା ସଦା ସର୍ବଦା ତୁମ ଉପରେ ରହୁ।
+            </p>
+
+            <button id="nextBtn" class="gold-button">
+                OPEN YOUR BLESSING LETTER
+            </button>
+
+        </div>
+
+        <footer class="film-footer">
+            A DIVINE NEW YEAR CELEBRATION · 2027
+        </footer>
+
+    </main>
+
+    <!-- Blessing Letter Section -->
+    <section id="letter" class="screen letter-screen">
+
+        <div class="letter-frame">
+
+            <p class="letter-kicker">
+                ମହାପ୍ରଭୁଙ୍କ ଦିବ୍ୟ ଆଶୀର୍ବାଦ
+            </p>
+
+            <h1>
+                ନୂତନ ବର୍ଷର ହାର୍ଦ୍ଦିକ ଶୁଭେଚ୍ଛା
+            </h1>
+
+            <div class="ornament">✦ ━━━━━ ✦</div>
+
+            <p class="letter-greeting">
+                Hyy Dear, ❤️
+            </p>
+
+            <p>
+                ଆଉ ଏକ ନୂତନ ବର୍ଷର ଶୁଭାରମ୍ଭରେ
+                ମହାପ୍ରଭୁ ଶ୍ରୀଜଗନ୍ନାଥଙ୍କ ଅପାର କୃପା
+                ତୁମ ଜୀବନକୁ ସୁଖ, ଶାନ୍ତି ଓ ଆନନ୍ଦରେ
+                ଭରିଦେଉ।
+            </p>
+
+            <p>
+                ମହାପ୍ରଭୁଙ୍କ ଆଶୀର୍ବାଦ ସବୁବେଳେ
+                ତୁମ ସହିତ ରହୁ। ତୁମର ପ୍ରତ୍ୟେକ
+                ସ୍ୱପ୍ନ ସାକାର ହେଉ, ପ୍ରତ୍ୟେକ
+                ପଦକ୍ଷେପ ସଫଳତାର ପଥ ଦେଖାଉ
+                ଏବଂ ପ୍ରତ୍ୟେକ ଦିନ ନୂଆ ଆଶା
+                ଓ ଖୁସି ନେଇ ଆସୁ।
+            </p>
+
+            <p>
+                ଜୀବନରେ ଯେତେ ବାଧାବିଘ୍ନ ଆସୁନା
+                କାହିଁକି, ମହାପ୍ରଭୁ ତୁମକୁ ସେସବୁର
+                ସାମ୍ନା କରିବାକୁ ସାହସ ଓ ଶକ୍ତି
+                ପ୍ରଦାନ କରନ୍ତୁ।
+            </p>
+
+            <p>
+                ତୁମ ପରିବାରରେ ସଦା ହସ, ଖୁସି,
+                ଭଲପାଇବା ଓ ସମୃଦ୍ଧି ଭରି ରହୁ।
+                ଏହି ନୂତନ ବର୍ଷ ତୁମ ଜୀବନରେ
+                ଅନେକ ସୁନ୍ଦର ସ୍ମୃତି ଓ
+                ସଫଳତା ନେଇ ଆସୁ।
+            </p>
+
+            <p class="letter-blessing">
+                ମହାପ୍ରଭୁ ଶ୍ରୀଜଗନ୍ନାଥଙ୍କ ଚରଣରେ
+                ଏତିକି ପ୍ରାର୍ଥନା —
+                ତୁମର ପ୍ରତ୍ୟେକ ଦିନ ମଙ୍ଗଳମୟ ହେଉ।
+            </p>
+
+            <h2>
+                ନବବର୍ଷ ୨୦୨୭ ର ହାର୍ଦ୍ଦିକ ଶୁଭେଚ୍ଛା
+            </h2>
+
+            <p class="letter-sign">
+                ଅଶେଷ ଶୁଭକାମନା ସହିତ ❤️<br>
+                ॥ ଜୟ ଜଗନ୍ନାଥ ॥
+            </p>
+
+            <button id="backBtn" class="gold-button">
+                RETURN TO THE CELEBRATION
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- Background Music -->
+    <audio
+        id="music"
+        src="assets/music/devotional.mp3"
+        preload="auto"
+        loop>
+    </audio>
+
+    <!-- Main JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
